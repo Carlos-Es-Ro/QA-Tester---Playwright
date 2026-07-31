@@ -1,0 +1,20 @@
+{
+  "checkbox4.py::test_checkbox": true,
+  "select.py": true,
+  "select1.py::test_select1": true,
+  "lista_dinamica.py::test_lista_dinamica": true,
+  "multiplesTest.py::test_inicio": true,
+  "multiplesTest.py::test_carga_textos": true,
+  "multiplesTest.py::test_checkbox": true,
+  "multiplesTest.py::test_upload": true,
+  "sessionLogin.py::test_sesion_val_nom": true,
+  "sessionLogin.py::test_sesion_val_password": true,
+  "sessionLogin.py::testSession4": true,
+  "Parametrizar.py::test_sesion_val_nom": true,
+  "Parametrizar.py::test_sesion_val_password": true,
+  "Parametrizar.py::testEval[6*9-44]": true,
+  "Reporte.py::testParametrizar[Erika-Paz-erikapaz@gmail.com]": true,
+  "Reporte.py::testParametrizar[juan-Perez-juan@gmail.com]": true,
+  "Reporte.py::testParametrizar[Erika-Lopez-erikalo@gmail.com]": true,
+  "Reporte.py::testParametrizar[rodrigo-villanueva-rodrigo@gmail.com]": true
+}
